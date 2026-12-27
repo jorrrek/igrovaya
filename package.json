@@ -1,0 +1,17 @@
+{
+  "name": "nightfall-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node precision-test.mjs && node horse-test.mjs && node tests.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

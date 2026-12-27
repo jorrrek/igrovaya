@@ -1,0 +1,15 @@
+<div id="loading">N I G H T F A L L</div>
+<main hidden><div id="found" hidden></div><div id="hint" hidden></div>
+<div id="player"><div id="portrait"></div><div id="stats"><b>Стрелок</b> <span id="lvl"></span><div id="hp"><div></div><span></span></div><div id="xp"></div></div></div>
+<div id="location"><small>М Ё Р Т В Ы Й　 О К Р У Г</small><div></div></div>
+<div id="quest"><i></i><div><small>РОЗЫСК</small><b></b><span></span></div></div>
+<canvas id="map" width="300" height="300"></canvas>
+<button id="mute" data-i="volume-high" title="Звук"></button>
+<div id="crew"></div><div id="down"></div><div id="vote"></div><div id="marks"></div><div id="toast"></div>
+<div id="menu"><button id="bag" data-i="bag" data-k="I" aria-label="Сумка"></button><button id="party" data-i="party" data-k="P" aria-label="Отряд"></button><button id="shop" data-i="shop" data-k="T" aria-label="Лавка"></button><button id="chart" data-i="map" data-k="M" aria-label="Карта"></button></div>
+<div id="left"><button id="horse" data-i="horse" data-k="E" aria-label="Конь"></button><button id="drink" data-i="drink" data-k="F" aria-label="Тоник"></button></div>
+<div id="weapon"><div></div><section></section></div>
+<div id="right"><button id="roll" data-i="roll" data-k="Shift" aria-label="Рывок"></button><button id="ult" data-i="burst" data-k="Q" aria-label="Приём"></button><button id="fire" data-i="fire" data-k="Пробел" aria-label="Атака"></button></div>
+<div id="stick"><div></div></div>
+<div id="modal" hidden><article></article></div>
+</main>
